@@ -1,1 +1,2 @@
-# customer_segmentation_using_clustering_model
+# customer_segmentation
+Customers segmentation using clustering models to give products and services recommendations
